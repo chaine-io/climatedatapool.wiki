@@ -1,7 +1,7 @@
 # Welcome to the ClimateDataPool wiki!
 
-## Topics
+## Topics (h2)
 
-### Table of Contents
+### Table of Contents (h3)
 
-StakeholderStories
+[Stakeholder Stories](StakeholderStories)
