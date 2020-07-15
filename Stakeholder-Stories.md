@@ -1,6 +1,6 @@
 # Stakeholder Stories
 
-These user stories are meant to describe context for the PoC. The functionality in the details may go beyond what's needed for the Hackathon but is included for relevance.
+These user stories are meant to describe context for the PoC. The functionality in the details goes beyond what's needed for the Hackathon but is included for relevance. See the [Minimal Viable Proof of Concept](StoriesForMVPoC) for the abridged version containing functionality to be implemented. 
 
 ## Country Civil Servant Reporting
 
