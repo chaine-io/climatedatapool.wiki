@@ -1,4 +1,4 @@
-This is a minimal version of the Stakeholder Stories, abridged for the PoC. Most aspects are meant to be implemented in the PoC. Items in [brackets] could be triaged.
+This is a minimal version of the [Stakeholder Stories](Stakeholder-Stories), abridged for the PoC. Most aspects described here are meant to be implemented in the PoC. Items in [brackets] could be triaged.
 
 There are two users, Sam the Civil Servant and Reilly the Researcher, plus the actions of the platform.
 
