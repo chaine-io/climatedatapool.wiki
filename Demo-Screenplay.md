@@ -1,8 +1,9 @@
 # Demo Screenplay
-HackFS is asking for video demos, so it won't be live. We can record using Zoom. The video will demonstrate the steps as outlined in the [Stories for the MVPoC](Stories for the MVPoC) wiki doc.
+HackFS is asking for video demos, so it won't be live. We can record using Zoom. The video will demonstrate the steps as outlined in the [Stories for the MVPoC](Stories-for-the-MVPoC) doc.  \
 Note: this is an ideal script, as though we had the skills available to implement the functionality. We'll have to triage depending on what's realistic.
 
-For the demo are three preloaded browser tabs and two terminal screens:  \
+For the demo are three preloaded browser tabs and two terminal screens:  
+
 Tab 1: Title page with the ClimateDataPool logo.  \
 Tab 2: GitHub wiki with user story.  \
 Tab 3: Upload form for the Civil Servant  \
